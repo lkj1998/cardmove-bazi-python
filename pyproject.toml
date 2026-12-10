@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cardmove-bazi"
+version = "1.0.0"
+description = "Deterministic True Solar Time BaZi (Four Pillars), 64 I Ching Hexagrams, Hourly Qi Men Dun Jia, Chinese Almanac & Remote MCP client for Python AI agents."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "CardMove Studio", email = "contact@next-move.cn" }
+]
+keywords = [
+  "bazi",
+  "four-pillars",
+  "true-solar-time",
+  "equation-of-time",
+  "i-ching",
+  "zhouyi",
+  "qimen-dunjia",
+  "chinese-calendar",
+  "solar-terms",
+  "mcp",
+  "model-context-protocol",
+  "openai-agents",
+  "anthropic",
+  "langchain",
+  "crewai",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Astronomy",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+  "tzdata>=2024.1; sys_platform == 'win32'",
+]
+
+[project.urls]
+Homepage = "https://nextmove.im/datasets"
+Documentation = "https://nextmove.im/docs/en/features/open-api"
+Repository = "https://github.com/lkj1998/cardmove-bazi-python"
+Benchmark = "https://nextmove.im/methodology/benchmark"
+"Zenodo DOI" = "https://doi.org/10.5281/zenodo.25019485"
+"Remote MCP" = "https://nextmove.im/mcp"
+"npm MCP Package" = "https://www.npmjs.com/package/cardmove-bazi-mcp"
+
+[project.scripts]
+cardmove-bazi = "cardmove_bazi.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cardmove_bazi*"]
+
+[tool.setuptools.package-data]
+cardmove_bazi = ["data/*.json"]
