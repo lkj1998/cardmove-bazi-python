@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![PyPI version](https://img.shields.io/pypi/v/cardmove-bazi.svg)](https://pypi.org/project/cardmove-bazi/)
 [![Hugging Face Datasets](https://img.shields.io/badge/Hugging%20Face-Datasets%20CC--BY--4.0-ffd21e)](https://huggingface.co/datasets/cardmove/eastern-cultural-astronomical-datasets)
+[![Hugging Face Space](https://img.shields.io/badge/Hugging%20Face-Live%20MCP%20Playground-ff9d00)](https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp)
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019485.svg)](https://doi.org/10.5281/zenodo.25019485)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Remote MCP](https://img.shields.io/badge/Remote%20MCP-nextmove.im%2Fmcp-black.svg)](https://nextmove.im/docs/en/features/open-api)
@@ -11,7 +12,7 @@
 
 - **Zero external runtime dependencies** on Linux/macOS (Python standard library only; `tzdata` marker on Windows).
 - **22/22 exact-second astronomical parity** audited against **[CERN Zenodo DOI `10.5281/zenodo.25019485`](https://doi.org/10.5281/zenodo.25019485)** (including Tokyo vs. Seoul 51-minute longitude gap, ambiguous bare `CST` rejection, US Autumn DST repeated hour dual-chart output, Late Zi solar-midnight rollback, and the **2027 Fire Goat / Ding-Wei Feb 3 New York cross-date Li Chun boundary**).
-- **Direct access to live stateless Remote MCP (`https://nextmove.im/mcp`)** — zero API key, zero login, pure JSON-RPC 2.0 Streamable HTTP ([Official MCP Registry Glama Grade A Connector](https://glama.ai/mcp/connectors/io.github.lkj1998/cardmove-bazi-mcp)).
+- **Direct access to live stateless Remote MCP (`https://nextmove.im/mcp`)** — zero API key, zero login, pure JSON-RPC 2.0 Streamable HTTP ([Official MCP Registry Glama Grade A Connector](https://glama.ai/mcp/connectors/io.github.lkj1998/cardmove-bazi-mcp) · [Live Browser Playground on Hugging Face Spaces](https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp)).
 - **Ready-to-drop tool schemas** for **OpenAI Chat Completions / Agents SDK**, **Anthropic Claude Tool Use**, **LangChain**, and **CrewAI**.
 
 ---
