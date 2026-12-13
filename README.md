@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![PyPI version](https://img.shields.io/pypi/v/cardmove-bazi.svg)](https://pypi.org/project/cardmove-bazi/)
+[![Hugging Face Datasets](https://img.shields.io/badge/Hugging%20Face-Datasets%20CC--BY--4.0-ffd21e)](https://huggingface.co/datasets/cardmove/eastern-cultural-astronomical-datasets)
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019485.svg)](https://doi.org/10.5281/zenodo.25019485)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Remote MCP](https://img.shields.io/badge/Remote%20MCP-nextmove.im%2Fmcp-black.svg)](https://nextmove.im/docs/en/features/open-api)
